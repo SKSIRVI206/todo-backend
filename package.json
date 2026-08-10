@@ -1,0 +1,19 @@
+{
+  "name": "apiendpoint",
+  "version": "1.0.0",
+  "description": "Api Endpoint for Todo List ",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev":"nodemon index.js"
+  },
+  "author": "Sksirvi",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
